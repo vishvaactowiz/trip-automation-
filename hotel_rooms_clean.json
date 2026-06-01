@@ -35,30 +35,11 @@
             ],
             "rates": [
                 {
-                    "rate_key": "1420090254_AGG7AI-FOU2NZ-9-B",
-                    "room_code": "AGG7AI-FOU2NZ-9-B",
-                    "physical_room_id": "317339763",
-                    "physical_room_name": "Deluxe Suite",
-                    "price_INR": 275257.08,
-                    "payment_method": "Prepay online",
-                    "meal_included": true,
-                    "meal_description": "Includes 1 great breakfast",
-                    "guest_count": 1,
-                    "child_count": 0,
-                    "cancellation_policy": "Free cancellation before 14:00, Jun 18, 2026 (hotel's local time)",
-                    "free_cancellation": true,
-                    "confirmation_type": "Instant confirmation",
-                    "available": true,
-                    "rooms_remaining": 5,
-                    "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
-                },
-                {
                     "rate_key": "1420090254_AGG7AI-FOU2NH-Z-1",
                     "room_code": "AGG7AI-FOU2NH-Z-1",
                     "physical_room_id": "317339763",
                     "physical_room_name": "Deluxe Suite",
-                    "price_INR": 282549.82,
+                    "price_INR": 274428.56,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -70,14 +51,28 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 274,428.56",
+                        "quantityDays": "₹ 16,611.94 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 6,921.14"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 41,861.54"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1297752391_Z7A058-C-U-C",
                     "room_code": "Z7A058-C-U-C",
                     "physical_room_id": "317339763",
                     "physical_room_name": "Deluxe Suite",
-                    "price_INR": 315573.51,
+                    "price_INR": 315857.72,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 3 great breakfasts",
@@ -89,10 +84,20 @@
                     "available": true,
                     "rooms_remaining": 10,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 315,857.72",
+                        "quantityDays": "₹ 19,136.81 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 47,942.46"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 275257.08,
+            "cheapest_price_INR": 274428.56,
             "cheapest_offer": "Breakfast and free cancellation"
         },
         {
@@ -133,7 +138,7 @@
                     "room_code": "AG8KA8-CDKKNO-9-B",
                     "physical_room_id": "377011422",
                     "physical_room_name": "Deluxe Room 1 King bed",
-                    "price_INR": 99180.34,
+                    "price_INR": 96350.95,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 1 great breakfast",
@@ -145,7 +150,21 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Lowest price with meal(s) and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 96,350.95",
+                        "quantityDays": "₹ 6,554.52 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 2,411.10"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 4,587.66"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1235954982_J6TYXT-B-9-B",
@@ -164,14 +183,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Lowest price with meal(s) and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 100,959.35",
+                        "quantityDays": "₹ 6,602.50 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 8,524.35"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1420175791_AG8KA8-CDKKNQ-Z-1",
                     "room_code": "AG8KA8-CDKKNQ-Z-1",
                     "physical_room_id": "377011422",
                     "physical_room_name": "Deluxe Room 1 King bed",
-                    "price_INR": 106292.49,
+                    "price_INR": 103198.46,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -183,7 +212,21 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 103,198.46",
+                        "quantityDays": "₹ 7,020.34 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 2,571.45"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 4,913.72"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1235954982_J6TYXT-1-Z-1",
@@ -202,14 +245,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 109,139.80",
+                        "quantityDays": "₹ 7,077.50 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 10,054.80"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1130328159_INXTY6-C-U-C",
                     "room_code": "INXTY6-C-U-C",
                     "physical_room_id": "377011422",
                     "physical_room_name": "Deluxe Room 1 King bed",
-                    "price_INR": 156724.15,
+                    "price_INR": 156864.89,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 3 great breakfasts",
@@ -221,11 +274,21 @@
                     "available": true,
                     "rooms_remaining": 10,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 156,864.89",
+                        "quantityDays": "₹ 9,503.98 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 23,809.33"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 99180.34,
-            "cheapest_offer": "Breakfast and free cancellation"
+            "cheapest_price_INR": 96350.95,
+            "cheapest_offer": "Lowest price with meal(s) and free cancellation"
         },
         {
             "physical_room_id": 480765371,
@@ -256,7 +319,7 @@
                     "room_code": "AGG7AU-CDKKNO-9-B",
                     "physical_room_id": "480765371",
                     "physical_room_name": "Luxury Room, 2 Twin Beds",
-                    "price_INR": 115494.94,
+                    "price_INR": 111108.34,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 1 great breakfast",
@@ -268,7 +331,17 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 111,108.34",
+                        "quantityDays": "₹ 7,936.32 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 2,803.04"
+                            }
+                        ],
+                        "tax": []
+                    }
                 },
                 {
                     "rate_key": "1235954131_J6TY9F-B-9-B",
@@ -287,14 +360,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 118,587.55",
+                        "quantityDays": "₹ 7,606.79 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 12,092.55"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1420090267_AGG7AU-CDKKNQ-Z-1",
                     "room_code": "AGG7AU-CDKKNQ-Z-1",
                     "physical_room_id": "480765371",
                     "physical_room_name": "Luxury Room, 2 Twin Beds",
-                    "price_INR": 122712.38,
+                    "price_INR": 119136.48,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -306,7 +389,17 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 119,136.48",
+                        "quantityDays": "₹ 8,509.76 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 3,011.50"
+                            }
+                        ],
+                        "tax": []
+                    }
                 },
                 {
                     "rate_key": "1235954131_J6TY9F-1-Z-1",
@@ -325,14 +418,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 125,878.80",
+                        "quantityDays": "₹ 8,081.79 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 12,733.80"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1638316575_RC4S5R-C-U-C",
                     "room_code": "RC4S5R-C-U-C",
                     "physical_room_id": "480765371",
                     "physical_room_name": "Luxury Room, 2 Twin Beds",
-                    "price_INR": 173376.96,
+                    "price_INR": 173532.54,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 3 great breakfasts",
@@ -344,10 +447,20 @@
                     "available": true,
                     "rooms_remaining": 10,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 173,532.54",
+                        "quantityDays": "₹ 10,513.83 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 26,338.96"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 115494.94,
+            "cheapest_price_INR": 111108.34,
             "cheapest_offer": "Breakfast and free cancellation"
         },
         {
@@ -378,7 +491,7 @@
                     "room_code": "AGIOO6-CDKKNO-9-B",
                     "physical_room_id": "480765372",
                     "physical_room_name": "Grand Luxury Room",
-                    "price_INR": 266911.94,
+                    "price_INR": 264806.65,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 1 great breakfast",
@@ -390,14 +503,28 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 264,806.65",
+                        "quantityDays": "₹ 16,029.52 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 6,940.12"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 40,393.36"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1420148643_AGIOO6-CDKKNQ-Z-1",
                     "room_code": "AGIOO6-CDKKNQ-Z-1",
                     "physical_room_id": "480765372",
                     "physical_room_name": "Grand Luxury Room",
-                    "price_INR": 288173.34,
+                    "price_INR": 279785.39,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -409,14 +536,28 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 279,785.39",
+                        "quantityDays": "₹ 16,936.20 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 7,310.08"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 42,678.72"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1638344282_RC6484-C-U-C",
                     "room_code": "RC6484-C-U-C",
                     "physical_room_id": "480765372",
                     "physical_room_name": "Grand Luxury Room",
-                    "price_INR": 333573.94,
+                    "price_INR": 333872.83,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 3 great breakfasts",
@@ -426,12 +567,22 @@
                     "free_cancellation": true,
                     "confirmation_type": "Instant confirmation",
                     "available": true,
-                    "rooms_remaining": 10,
+                    "rooms_remaining": 9,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 333,872.83",
+                        "quantityDays": "₹ 20,228.20 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 50,678.15"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 266911.94,
+            "cheapest_price_INR": 264806.65,
             "cheapest_offer": "Breakfast and free cancellation"
         },
         {
@@ -467,7 +618,7 @@
                     "room_code": "AG6VR4-CDKKNO-9-B",
                     "physical_room_id": "480765373",
                     "physical_room_name": "Deluxe Room, 2 Twin Beds",
-                    "price_INR": 99180.34,
+                    "price_INR": 96350.95,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 1 great breakfast",
@@ -479,7 +630,21 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Lowest price with meal(s) and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 96,350.95",
+                        "quantityDays": "₹ 6,554.52 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 2,411.10"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 4,587.66"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1235955690_J6TSII-B-9-B",
@@ -498,14 +663,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Lowest price with meal(s) and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 100,959.35",
+                        "quantityDays": "₹ 6,602.50 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 8,524.35"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1420017818_AG6VR4-CDKKNQ-Z-1",
                     "room_code": "AG6VR4-CDKKNQ-Z-1",
                     "physical_room_id": "480765373",
                     "physical_room_name": "Deluxe Room, 2 Twin Beds",
-                    "price_INR": 106292.49,
+                    "price_INR": 103198.46,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -517,7 +692,21 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 103,198.46",
+                        "quantityDays": "₹ 7,020.34 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 2,571.45"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 4,913.72"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1235955690_J6TSII-1-Z-1",
@@ -536,14 +725,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 109,139.80",
+                        "quantityDays": "₹ 7,077.50 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 10,054.80"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1130358215_INPGP9-C-U-C",
                     "room_code": "INPGP9-C-U-C",
                     "physical_room_id": "480765373",
                     "physical_room_name": "Deluxe Room, 2 Twin Beds",
-                    "price_INR": 156724.15,
+                    "price_INR": 156864.89,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 3 great breakfasts",
@@ -555,11 +754,21 @@
                     "available": true,
                     "rooms_remaining": 10,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 156,864.89",
+                        "quantityDays": "₹ 9,503.98 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 23,809.33"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 99180.34,
-            "cheapest_offer": "Breakfast and free cancellation"
+            "cheapest_price_INR": 96350.95,
+            "cheapest_offer": "Lowest price with meal(s) and free cancellation"
         },
         {
             "physical_room_id": 480765375,
@@ -588,7 +797,7 @@
                     "room_code": "AGGA92-CDKKNO-9-B",
                     "physical_room_id": "480765375",
                     "physical_room_name": "Luxury King Room",
-                    "price_INR": 115494.94,
+                    "price_INR": 111108.34,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 1 great breakfast",
@@ -600,7 +809,17 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 111,108.34",
+                        "quantityDays": "₹ 7,936.32 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 2,803.04"
+                            }
+                        ],
+                        "tax": []
+                    }
                 },
                 {
                     "rate_key": "1235957792_J6TUDV-B-9-B",
@@ -619,14 +838,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 118,587.55",
+                        "quantityDays": "₹ 7,606.79 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 12,092.55"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1420098889_AGGA92-CDKKNQ-Z-1",
                     "room_code": "AGGA92-CDKKNQ-Z-1",
                     "physical_room_id": "480765375",
                     "physical_room_name": "Luxury King Room",
-                    "price_INR": 122712.38,
+                    "price_INR": 119136.48,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -638,7 +867,17 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 119,136.48",
+                        "quantityDays": "₹ 8,509.76 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 3,011.50"
+                            }
+                        ],
+                        "tax": []
+                    }
                 },
                 {
                     "rate_key": "1235957792_J6TUDV-1-Z-1",
@@ -657,14 +896,24 @@
                     "available": true,
                     "rooms_remaining": 8,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 125,878.80",
+                        "quantityDays": "₹ 8,081.79 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 12,733.80"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1638307435_RC4HCU-C-U-C",
                     "room_code": "RC4HCU-C-U-C",
                     "physical_room_id": "480765375",
                     "physical_room_name": "Luxury King Room",
-                    "price_INR": 173376.96,
+                    "price_INR": 173532.54,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 3 great breakfasts",
@@ -676,10 +925,20 @@
                     "available": true,
                     "rooms_remaining": 10,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 173,532.54",
+                        "quantityDays": "₹ 10,513.83 x 14 nights",
+                        "special_discount": [],
+                        "tax": [
+                            {
+                                "VAT": "₹ 26,338.96"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 115494.94,
+            "cheapest_price_INR": 111108.34,
             "cheapest_offer": "Breakfast and free cancellation"
         },
         {
@@ -700,7 +959,7 @@
                 "https://ak-d.tripcdn.com/images/0222d12000i41ui6k0CA6.jpg",
                 "https://ak-d.tripcdn.com/images/1mc3d12000royxhfo3980.png",
                 "https://ak-d.tripcdn.com/images/1ik1n12000r056spbF460.jpg",
-                "https://ak-d.tripcdn.com/images/0226212000eu0sdmf32DF.jpg",
+                "https://ak-d.tripcdn.com/images/0220d120008via7738F71.jpg",
                 "https://ak-d.tripcdn.com/images/0222r12000i66lfmp7832.jpg",
                 "https://ak-d.tripcdn.com/images/0226r120009cc48kuF98F.jpg"
             ],
@@ -710,7 +969,7 @@
                     "room_code": "OW3AMP-CDKKNO-9-B",
                     "physical_room_id": "563068031",
                     "physical_room_name": "Taj Club Room King Bed",
-                    "price_INR": 141673.28,
+                    "price_INR": 137435.62,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 1 great breakfast",
@@ -722,14 +981,28 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 137,435.62",
+                        "quantityDays": "₹ 8,319.39 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 1,525.30"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 20,964.16"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1567111895_OW3AMP-CDKKNQ-Z-1",
                     "room_code": "OW3AMP-CDKKNQ-Z-1",
                     "physical_room_id": "563068031",
                     "physical_room_name": "Taj Club Room King Bed",
-                    "price_INR": 158273.5,
+                    "price_INR": 153668.76,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -741,10 +1014,24 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 153,668.76",
+                        "quantityDays": "₹ 9,302.04 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 1,710.10"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 23,440.20"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 141673.28,
+            "cheapest_price_INR": 137435.62,
             "cheapest_offer": "Breakfast and free cancellation"
         },
         {
@@ -771,7 +1058,7 @@
                     "room_code": "QFSBCH-CDKKNO-9-B",
                     "physical_room_id": "563070051",
                     "physical_room_name": "Taj Club Twin Room",
-                    "price_INR": 141673.28,
+                    "price_INR": 137435.62,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 1 great breakfast",
@@ -783,14 +1070,28 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 137,435.62",
+                        "quantityDays": "₹ 8,319.39 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 1,525.30"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 20,964.16"
+                            }
+                        ]
+                    }
                 },
                 {
                     "rate_key": "1585232338_QFSBCH-CDKKNQ-Z-1",
                     "room_code": "QFSBCH-CDKKNQ-Z-1",
                     "physical_room_id": "563070051",
                     "physical_room_name": "Taj Club Twin Room",
-                    "price_INR": 158273.5,
+                    "price_INR": 153668.76,
                     "payment_method": "Prepay online",
                     "meal_included": true,
                     "meal_description": "Includes 2 great breakfasts",
@@ -802,12 +1103,26 @@
                     "available": true,
                     "rooms_remaining": 5,
                     "sold_out": false,
-                    "offer_label": "Breakfast and free cancellation"
+                    "offer_label": "Breakfast and free cancellation",
+                    "total_price_info": {
+                        "total_price": "₹ 153,668.76",
+                        "quantityDays": "₹ 9,302.04 x 14 nights",
+                        "special_discount": [
+                            {
+                                "Special Discount": "-₹ 1,710.10"
+                            }
+                        ],
+                        "tax": [
+                            {
+                                "Goods & services tax": "₹ 23,440.20"
+                            }
+                        ]
+                    }
                 }
             ],
-            "cheapest_price_INR": 141673.28,
+            "cheapest_price_INR": 137435.62,
             "cheapest_offer": "Breakfast and free cancellation"
         }
     ],
-    "total_rates": 30
+    "total_rates": 29
 }

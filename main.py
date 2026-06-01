@@ -227,6 +227,7 @@ def extract_bedroom_data(raw: dict) -> dict:
         confirm = sr.get("confirmInfo", {})
         guests  = sr.get("guestCountInfo", {})
         title   = sr.get("titleInfo",  {})
+        total_price_info = sr.get("totalPriceInfo", {}) 
         rates.append({
             "rate_key"            : rate_key,
             "room_code"           : sr.get("roomCode"),
@@ -245,6 +246,19 @@ def extract_bedroom_data(raw: dict) -> dict:
             "rooms_remaining"     : booking.get("remainRoomQuantity"),
             "sold_out"            : booking.get("isFullRoom", False),
             "offer_label"         : title.get("title"),
+            "total_price_info"    :{
+                "total_price" : total_price_info.get("total").get("content"),
+                "quantityDays" : total_price_info.get("quantityDays").get("title"),
+                "special_discount": [
+                    {item.get("title"): item.get("content")}
+                    for item in total_price_info.get("promotionTagList", [])
+                ],
+                "tax": [
+                    {item.get("title"): item.get("content")}
+                    for item in total_price_info.get("payTax", {}).get("items", [])
+                ]
+            
+            } 
         })
 
     rates.sort(key=lambda r: r["price_INR"] or float("inf"))
@@ -311,7 +325,7 @@ def scrape_hotel_rooms(params: dict):
         try:
             raw   = response.json()
             with open("bedroom.json", "w", encoding="utf-8") as f:
-                json.dump(raw, f, indent=4)
+                json.dump(raw, f, indent=4,ensure_ascii=False)
             print("Raw JSON saved → bedroom.json")
 
             clean = extract_bedroom_data(raw)
@@ -381,6 +395,6 @@ if __name__ == "__main__":
 
     print("\n City params resolved:")
     for k, v in city_params.items():
-        print(f"{k}: {v}")
+        print(f"   {k}: {v}")
 
     scrape_hotel_rooms(city_params)
